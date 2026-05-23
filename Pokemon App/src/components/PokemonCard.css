@@ -1,0 +1,188 @@
+.poke-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  position: relative;
+  cursor: pointer;
+}
+
+.poke-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, var(--type-light, #f5f5e8) 0%, transparent 60%);
+  opacity: 0.5;
+  transition: opacity 0.3s;
+  pointer-events: none;
+}
+
+.poke-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 16px 40px var(--shadow), 0 0 0 2px var(--type-color, var(--accent));
+  border-color: var(--type-color, var(--accent));
+}
+
+.poke-card:hover::before { opacity: 1; }
+
+.poke-card.featured {
+  max-width: 360px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.poke-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 1rem 0;
+}
+
+.poke-card-id {
+  font-family: 'Righteous', cursive;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+}
+
+.poke-fav {
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  color: var(--text-muted);
+  transition: all 0.2s;
+  padding: 2px 4px;
+  border-radius: 4px;
+  line-height: 1;
+}
+
+.poke-fav:hover, .poke-fav.active { color: #e74c3c; transform: scale(1.2); }
+
+.poke-card-img-wrap {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  height: 140px;
+}
+
+.poke-card-circle {
+  position: absolute;
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: var(--type-color, #ccc);
+  opacity: 0.12;
+}
+
+.poke-card-img {
+  position: relative;
+  height: 120px;
+  width: 120px;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 8px rgba(0,0,0,0.15));
+  transition: transform 0.3s;
+  z-index: 1;
+}
+
+.poke-card:hover .poke-card-img { transform: translateY(-4px) scale(1.08); }
+
+.poke-card-no-img {
+  font-size: 3rem;
+  color: var(--text-muted);
+  opacity: 0.4;
+}
+
+.poke-card-body {
+  padding: 0.5rem 1rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.poke-card-name {
+  font-family: 'Righteous', cursive;
+  font-size: 1.05rem;
+  margin: 0;
+  color: var(--text-primary);
+  letter-spacing: 0.02em;
+}
+
+.poke-card-types {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.poke-type-badge {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #fff;
+  padding: 2px 10px;
+  border-radius: 20px;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+}
+
+.poke-card-cta {
+  font-size: 0.75rem;
+  color: var(--accent);
+  font-weight: 600;
+  margin-top: 0.2rem;
+  letter-spacing: 0.04em;
+  transition: letter-spacing 0.2s;
+}
+
+.poke-card:hover .poke-card-cta { letter-spacing: 0.1em; }
+
+.poke-card-stats-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-top: 0.4rem;
+}
+
+.mini-stat {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.72rem;
+}
+
+.mini-stat-label {
+  width: 52px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  flex-shrink: 0;
+}
+
+.mini-stat-bar {
+  flex: 1;
+  height: 5px;
+  background: var(--hover-bg);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.mini-stat-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.5s ease;
+}
+
+.mini-stat-val {
+  width: 24px;
+  text-align: right;
+  color: var(--text-secondary);
+  font-weight: 600;
+}

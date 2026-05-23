@@ -1,0 +1,198 @@
+.home-page { min-height: 100vh; }
+
+/* Hero */
+.hero {
+  position: relative;
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 1.5rem 5rem;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.hero-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  opacity: 0.25;
+}
+
+.orb-1 { width: 400px; height: 400px; background: #e74c3c; top: -100px; left: -80px; }
+.orb-2 { width: 300px; height: 300px; background: #3498db; top: 50px; right: -60px; }
+.orb-3 { width: 250px; height: 250px; background: #f39c12; bottom: -50px; left: 30%; }
+.orb-4 { width: 200px; height: 200px; background: #9b59b6; top: 20%; left: 50%; }
+.orb-5 { width: 180px; height: 180px; background: #2ecc71; bottom: 10%; right: 20%; }
+.orb-6 { width: 150px; height: 150px; background: #1abc9c; top: 60%; left: 10%; }
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.2rem;
+  max-width: 600px;
+  width: 100%;
+}
+
+.hero-eyebrow {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--accent);
+  margin: 0;
+}
+
+.hero-title {
+  font-family: 'Righteous', cursive;
+  font-size: clamp(2.8rem, 8vw, 5rem);
+  line-height: 1;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1em;
+  color: var(--text-primary);
+}
+
+.hero-title-accent {
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-sub {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  margin: 0;
+  max-width: 420px;
+}
+
+.hero-hints {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.hint-tag {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  text-decoration: none;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  transition: all 0.2s;
+}
+
+.hint-tag:hover { border-color: var(--accent); color: var(--accent); }
+
+/* Daily section */
+.daily-section {
+  padding: 3rem 1.5rem 4rem;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.section-header { margin-bottom: 2rem; }
+
+.section-badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--accent);
+  background: var(--accent-subtle);
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 0.8rem;
+}
+
+.section-title {
+  font-family: 'Righteous', cursive;
+  font-size: 2rem;
+  margin: 0 0 0.4rem;
+  color: var(--text-primary);
+}
+
+.section-sub {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.daily-card-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+/* CTA */
+.browse-cta {
+  padding: 2rem 1.5rem 5rem;
+}
+
+.cta-inner {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 2.5rem 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-inner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--gradient);
+  opacity: 0.04;
+}
+
+.cta-inner h3 {
+  font-family: 'Righteous', cursive;
+  font-size: 1.5rem;
+  margin: 0 0 0.6rem;
+  color: var(--text-primary);
+}
+
+.cta-inner p {
+  color: var(--text-secondary);
+  margin: 0 0 1.4rem;
+  font-size: 0.9rem;
+}
+
+.cta-btn {
+  display: inline-block;
+  background: var(--gradient);
+  color: #fff;
+  text-decoration: none;
+  padding: 0.7rem 1.8rem;
+  border-radius: 40px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+  transition: all 0.2s;
+  position: relative;
+}
+
+.cta-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px var(--accent-glow); }
+
+.error-text { color: #e74c3c; font-size: 0.9rem; }

@@ -1,0 +1,51 @@
+.favorites-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+
+.favorites-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.favorites-header h1 {
+  font-family: 'Righteous', cursive;
+  font-size: 2rem;
+  margin: 0 0 0.4rem;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.favorites-header p { color: var(--text-muted); margin: 0; }
+
+.pokemon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.empty-favs {
+  text-align: center;
+  padding: 5rem 1rem;
+  color: var(--text-muted);
+}
+
+.empty-favs span {
+  font-size: 5rem;
+  display: block;
+  opacity: 0.2;
+  margin-bottom: 1rem;
+}
+
+.empty-favs p { margin: 0 0 1rem; font-size: 1rem; }
+
+.empty-favs a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.empty-favs a:hover { text-decoration: underline; }
